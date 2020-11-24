@@ -1,1 +1,1 @@
-![](navigation.feature.subtitles.mp4)Example Video:
+![video](navigation.feature.subtitles.mp4)Example Video:
